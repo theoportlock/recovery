@@ -25,17 +25,23 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="1.3503869"
-     inkscape:cx="606.49287"
-     inkscape:cy="148.84623"
+     inkscape:zoom="0.88230747"
+     inkscape:cx="330.95039"
+     inkscape:cy="822.8424"
      inkscape:window-width="1920"
      inkscape:window-height="995"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg821" />
+     inkscape:current-layer="screen_11_13" />
   <defs
      id="defs7">
+    <rect
+       x="306.66462"
+       y="0"
+       width="346.96911"
+       height="39.8664"
+       id="rect9637" />
     <marker
        id="ah"
        viewBox="0 0 10 10"
@@ -45,100 +51,84 @@
        markerHeight="7"
        orient="auto">
       <path
-         d="M0 0L10 5L0 10z"
-         fill="#000"
+         d="M 0,0 10,5 0,10 Z"
+         fill="#000000"
          id="path4" />
     </marker>
   </defs>
-  <rect
-     width="980"
-     height="1572"
-     fill="#fff"
-     id="rect9" />
   <g
-     id="connectors">
+     id="connectors"
+     transform="translate(120)">
     <path
-       d="M337 78V100"
+       d="m 337,78 v 22"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        id="path11" />
     <path
-       d="M337 100H372"
+       d="M 337.54928,89.037042 H 501.38615"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
-       id="path13" />
+       id="path13"
+       sodipodi:nodetypes="cc" />
     <path
-       d="M205 100H470"
+       d="M 205,100 H 470"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        id="path15" />
     <path
-       d="M205 100V136"
+       d="m 205,100 v 36"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path17" />
     <path
-       d="M470 100V136"
+       d="m 470,100 v 36"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path19" />
     <path
-       d="M746 78V136"
+       d="m 205,194 v 60"
        fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path21" />
-    <path
-       d="M746 100H775"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path23" />
-    <path
-       d="M205 194V254"
-       fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path25" />
     <path
-       d="M205 225H235"
+       d="m 205,225 h 30"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path27" />
     <path
-       d="M205 298V368"
+       d="m 205,298 v 70"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path29" />
     <path
-       d="M205 325H235"
+       d="m 205,325 h 30"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path31" />
     <path
-       d="M205 412V472"
+       d="m 205,412 0,76"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
-       id="path33" />
+       id="path33"
+       sodipodi:nodetypes="cc" />
     <path
        d="m 205,443 h 30"
        fill="none"
@@ -147,40 +137,41 @@
        marker-end="url(#ah)"
        id="path35" />
     <path
-       d="M470 194V254"
+       d="m 470,194 v 60"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path37" />
     <path
-       d="M470 225H498"
+       d="m 470,225 h 28"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path39" />
     <path
-       d="M470 298V368"
+       d="m 470,298 v 70"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path41" />
     <path
-       d="M470 325H498"
+       d="m 470,325 h 28"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path43" />
     <path
-       d="M470 412V472"
+       d="m 470,412 v 76"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
-       id="path45" />
+       id="path45"
+       sodipodi:nodetypes="cc" />
     <path
        d="m 470,443 h 28"
        fill="none"
@@ -189,126 +180,84 @@
        marker-end="url(#ah)"
        id="path47" />
     <path
-       d="M746 194V254"
+       d="m 203,524 v 36"
        fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path49" />
-    <path
-       d="M746 225H776"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path51" />
-    <path
-       d="M746 298V368"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path53" />
-    <path
-       d="M746 325H776"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path55" />
-    <path
-       d="M746 412V472"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path57" />
-    <path
-       d="M746 441H776"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path59" />
-    <path
-       d="M203 524V560"
-       fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path61" />
     <path
-       d="M203 596V620"
+       d="m 203,596 v 24"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        id="path63" />
     <path
-       d="M94 620H271"
+       d="M 94,620 H 271"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        id="path65" />
     <path
-       d="M94 620V650"
+       d="m 94,620 v 30"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path67" />
     <path
-       d="M271 620V650"
+       d="m 271,620 v 30"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path69" />
     <path
-       d="M94 708V816"
+       d="M 94,708 V 816"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path71" />
     <path
-       d="M94 750H118"
+       d="m 94,750 h 24"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path73" />
     <path
-       d="M271 708V816"
+       d="M 271,708 V 816"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path75" />
     <path
-       d="M271 750H300"
+       d="m 271,750 h 29"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path77" />
     <path
-       d="M465 524V816"
+       d="M 465,524 V 816"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path79" />
     <path
-       d="M465 750H490"
+       d="m 465,750 h 25"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path81" />
     <path
-       d="M94 884V928"
+       d="m 94,884 v 44"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path83" />
@@ -320,9 +269,9 @@
        marker-end="url(#ah)"
        id="path85" />
     <path
-       d="M271 884V928"
+       d="m 271,884 v 44"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path87" />
@@ -334,9 +283,9 @@
        marker-end="url(#ah)"
        id="path89" />
     <path
-       d="M465 884V928"
+       d="m 465,884 v 44"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path91" />
@@ -348,142 +297,93 @@
        marker-end="url(#ah)"
        id="path93" />
     <path
-       d="M94 996V1070"
+       d="m 94,996 v 74"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path95" />
     <path
-       d="M94 1024H115"
+       d="m 94,1024 h 21"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path97" />
     <path
-       d="M271 996V1070"
+       d="m 271,996 v 74"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path99" />
     <path
-       d="M271 1024H298"
+       d="m 271,1024 h 27"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path101" />
     <path
-       d="M465 996V1070"
+       d="m 465,996 v 74"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path103" />
     <path
-       d="M465 1024H492"
+       d="m 465,1024 h 27"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path105" />
-    <path
-       d="M746 524V1070"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path107" />
-    <path
-       d="M746 1040H770"
-       fill="none"
-       stroke="#000"
-       stroke-width="1.2"
-       marker-end="url(#ah)"
-       id="path109" />
   </g>
   <g
-     id="boxes">
+     id="boxes"
+     transform="translate(120)">
     <g
        id="screen_11_13">
       <rect
          x="218"
-         y="8"
+         y="31.351793"
          width="238"
-         height="70"
-         fill="#fff"
-         stroke="#000"
+         height="46.648209"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect112" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="13"
-         fill="#000"
+         fill="#000000"
          id="text124"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="337.0"
-           y="23.8"
-           id="tspan114"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">11-13mo community screening</tspan><tspan
-           x="337.0"
-           y="39.6"
-           id="tspan116"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">(MUAC measurement and verbal</tspan><tspan
-           x="337.0"
-           y="55.5"
-           id="tspan118"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">consent)</tspan><tspan
-           x="337.0"
-           y="71.3"
-           id="tspan122"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan120"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 2110</tspan></text>
-    </g>
-    <g
-       id="screen_34_38">
-      <rect
-         x="627"
-         y="8"
-         width="238"
-         height="70"
-         fill="#fff"
-         stroke="#000"
-         stroke-width="1"
-         id="rect127" />
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial;white-space:pre;inline-size:629.162"
+         transform="translate(337.7472,20.827973)"
+         xml:space="preserve"><tspan
+           x="0"
+           y="23.799999"
+           id="tspan10947">11-13mo community screening
+</tspan><tspan
+           x="0"
+           y="37.133377"
+           id="tspan10949">(MUAC measurement and verbal consent)
+</tspan><tspan
+           x="0"
+           y="50.466751"
+           id="tspan10951">N = 2110</tspan></text>
       <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="13"
-         fill="#000"
-         id="text139"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="746.0"
-           y="23.8"
-           id="tspan129"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">34-38mo community screening</tspan><tspan
-           x="746.0"
-           y="39.6"
-           id="tspan131"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">(MUAC measurement and verbal</tspan><tspan
-           x="746.0"
-           y="55.5"
-           id="tspan133"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">consent)</tspan><tspan
-           x="746.0"
-           y="71.3"
-           id="tspan137"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan135"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 1350</tspan></text>
+         xml:space="preserve"
+         transform="translate(-120)"
+         id="text9635"
+         style="fill:#d8aef0;font-size:10.66666667px;stroke-linecap:round;paint-order:stroke markers fill;stroke-linejoin:bevel;stroke-width:0.4;-inkscape-font-specification:Arial;font-family:Arial;fill-opacity:1;white-space:pre;shape-inside:url(#rect9637)" />
     </g>
     <g
-       id="excluded">
+       id="screen_34_38" />
+    <g
+       id="excluded"
+       transform="translate(133.11421,-13.70942)">
       <rect
          x="372"
          y="82"
@@ -518,43 +418,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">study reached target, refusals</tspan></text>
     </g>
     <g
-       id="g169">
-      <rect
-         x="775"
-         y="81.991524"
-         width="200"
-         height="49.835651"
-         fill="#d9d9d9"
-         stroke="#000000"
-         stroke-width="1"
-         id="rect155" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="10"
-         fill="#000"
-         id="text167"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="875.0"
-           y="93.2"
-           id="tspan159"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Excluded: (<tspan
-   font-style="italic"
-   id="tspan157"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 780)</tspan><tspan
-           x="875.0"
-           y="105.4"
-           id="tspan161"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Reasons: Did not meet MUAC range,</tspan><tspan
-           x="875.0"
-           y="117.6"
-           id="tspan163"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">untested as study reached target,</tspan><tspan
-           x="875.0"
-           y="129.8"
-           id="tspan165"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">refusals</tspan></text>
-    </g>
+       id="g169" />
     <g
        id="box">
       <rect
@@ -562,32 +426,32 @@
          y="136"
          width="236"
          height="58"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect171" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text181"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="205.0"
-           y="154.6"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="205"
+           y="154.60001"
            id="tspan173"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">MUAC measurement in range</tspan><tspan
-           x="205.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">MUAC measurement in range</tspan><tspan
+           x="205"
            y="169.2"
            id="tspan175"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">for possible MAM (11-14cm)</tspan><tspan
-           x="205.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">for possible MAM (11-14cm)</tspan><tspan
+           x="205"
            y="183.8"
            id="tspan179"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan177"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 865</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 865</tspan></text>
     </g>
     <g
        id="g196">
@@ -596,67 +460,35 @@
          y="136"
          width="236"
          height="58"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect184" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text194"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="470.0"
-           y="154.6"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="470"
+           y="154.60001"
            id="tspan186"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">MUAC measurement in range</tspan><tspan
-           x="470.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">MUAC measurement in range</tspan><tspan
+           x="470"
            y="169.2"
            id="tspan188"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">for possible well-nourished (&gt; 14cm)</tspan><tspan
-           x="470.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">for possible well-nourished (&gt; 14cm)</tspan><tspan
+           x="470"
            y="183.8"
            id="tspan192"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan190"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 200</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 200</tspan></text>
     </g>
     <g
-       id="g210">
-      <rect
-         x="628"
-         y="136"
-         width="236"
-         height="58"
-         fill="#fff"
-         stroke="#000"
-         stroke-width="1"
-         id="rect198" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="12"
-         fill="#000"
-         id="text208"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="746.0"
-           y="154.6"
-           id="tspan200"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">MUAC measurement in range</tspan><tspan
-           x="746.0"
-           y="169.2"
-           id="tspan202"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">for possible MAM (11-14cm)</tspan><tspan
-           x="746.0"
-           y="183.8"
-           id="tspan206"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan204"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 570</tspan></text>
-    </g>
+       id="g210" />
     <g
        id="g224">
       <rect
@@ -665,31 +497,31 @@
          width="204"
          height="50"
          fill="#d9d9d9"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect212" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="10.5"
-         fill="#000"
+         fill="#000000"
          id="text222"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="337.0"
-           y="215.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="337"
+           y="215.89999"
            id="tspan216"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Excluded: (<tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Excluded: (<tspan
    font-style="italic"
    id="tspan214"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 323)</tspan><tspan
-           x="337.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 323)</tspan><tspan
+           x="337"
            y="228.7"
            id="tspan218"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Reasons: Lack of interest, logistical</tspan><tspan
-           x="337.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Reasons: Lack of interest, logistical</tspan><tspan
+           x="337"
            y="241.5"
            id="tspan220"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">issues, or unavailability</tspan></text>
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">issues, or unavailability</tspan></text>
     </g>
     <g
        id="g238">
@@ -699,66 +531,34 @@
          width="196"
          height="50"
          fill="#d9d9d9"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect226" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="10.5"
-         fill="#000"
+         fill="#000000"
          id="text236"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="596.0"
-           y="215.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="596"
+           y="215.89999"
            id="tspan230"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Excluded: (<tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Excluded: (<tspan
    font-style="italic"
    id="tspan228"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 91)</tspan><tspan
-           x="596.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 91)</tspan><tspan
+           x="596"
            y="228.7"
            id="tspan232"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Reasons: Non-response, family</tspan><tspan
-           x="596.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Reasons: Non-response, family</tspan><tspan
+           x="596"
            y="241.5"
            id="tspan234"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">refusal, relocation</tspan></text>
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">refusal, relocation</tspan></text>
     </g>
     <g
-       id="g252">
-      <rect
-         x="776"
-         y="200"
-         width="174"
-         height="50"
-         fill="#d9d9d9"
-         stroke="#000"
-         stroke-width="1"
-         id="rect240" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="10.5"
-         fill="#000"
-         id="text250"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="863.0"
-           y="215.9"
-           id="tspan244"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Excluded: (<tspan
-   font-style="italic"
-   id="tspan242"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 343)</tspan><tspan
-           x="863.0"
-           y="228.7"
-           id="tspan246"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Reasons: Refusal,</tspan><tspan
-           x="863.0"
-           y="241.5"
-           id="tspan248"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">unavailability, relocation</tspan></text>
-    </g>
+       id="g252" />
     <g
        id="g264">
       <rect
@@ -766,28 +566,28 @@
          y="254"
          width="236"
          height="44"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect254" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text262"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="205.0"
-           y="272.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="205"
+           y="272.89999"
            id="tspan256"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Clinic screening</tspan><tspan
-           x="205.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Clinic screening</tspan><tspan
+           x="205"
            y="287.5"
            id="tspan260"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan258"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 542</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 542</tspan></text>
     </g>
     <g
        id="g276">
@@ -796,59 +596,31 @@
          y="254"
          width="236"
          height="44"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect266" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text274"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="470.0"
-           y="272.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="470"
+           y="272.89999"
            id="tspan268"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Clinic screening</tspan><tspan
-           x="470.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Clinic screening</tspan><tspan
+           x="470"
            y="287.5"
            id="tspan272"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan270"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 109</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 109</tspan></text>
     </g>
     <g
-       id="g288">
-      <rect
-         x="628"
-         y="254"
-         width="236"
-         height="44"
-         fill="#fff"
-         stroke="#000"
-         stroke-width="1"
-         id="rect278" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="12"
-         fill="#000"
-         id="text286"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="746.0"
-           y="272.9"
-           id="tspan280"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Clinic screening</tspan><tspan
-           x="746.0"
-           y="287.5"
-           id="tspan284"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan282"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 227</tspan></text>
-    </g>
+       id="g288" />
     <g
        id="g302">
       <rect
@@ -864,24 +636,24 @@
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="10.5"
-         fill="#000"
+         fill="#000000"
          id="text300"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="337.0"
-           y="315.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="337"
+           y="315.89999"
            id="tspan294"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Excluded: (<tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Excluded: (<tspan
    font-style="italic"
    id="tspan292"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 383)</tspan><tspan
-           x="337.0"
-           y="328.7"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 383)</tspan><tspan
+           x="337"
+           y="328.70001"
            id="tspan296"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Reasons: Z-score not matched (362),</tspan><tspan
-           x="337.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Reasons: Z-score not matched (362),</tspan><tspan
+           x="337"
            y="341.5"
            id="tspan298"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">specimen denied (20), Illness (1)</tspan></text>
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">specimen denied (20), Illness (1)</tspan></text>
     </g>
     <g
        id="g320">
@@ -927,48 +699,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">family will relocate within next 3 years (1)</tspan></text>
     </g>
     <g
-       id="g338">
-      <rect
-         x="776"
-         y="301.98752"
-         width="200.49841"
-         height="56.024956"
-         fill="#d9d9d9"
-         stroke="#000000"
-         stroke-width="1"
-         id="rect322" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#000000"
-         id="text336"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"
-         y="4"><tspan
-           x="876"
-           y="312.20001"
-           id="tspan326"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Excluded: (<tspan
-   font-style="italic"
-   id="tspan324"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 152)</tspan><tspan
-           x="876"
-           y="322.60001"
-           id="tspan328"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Reasons: Reasons: Z-score not matched</tspan><tspan
-           x="876"
-           y="333"
-           id="tspan330"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">(146), specimen denied (4), congenital</tspan><tspan
-           x="876"
-           y="343.29999"
-           id="tspan332"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">malformation (1), enrolled in another</tspan><tspan
-           x="876"
-           y="353.70001"
-           id="tspan334"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">trial (1)</tspan></text>
-    </g>
+       id="g338" />
     <g
        id="g350">
       <rect
@@ -976,28 +707,28 @@
          y="368"
          width="236"
          height="44"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect340" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text348"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="205.0"
-           y="386.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="205"
+           y="386.89999"
            id="tspan342"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Eligible for enrollment</tspan><tspan
-           x="205.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Eligible for enrollment</tspan><tspan
+           x="205"
            y="401.5"
            id="tspan346"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan344"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 159</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 159</tspan></text>
     </g>
     <g
        id="g362">
@@ -1006,59 +737,31 @@
          y="368"
          width="236"
          height="44"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect352" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text360"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="470.0"
-           y="386.9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="470"
+           y="386.89999"
            id="tspan354"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Eligible for enrollment</tspan><tspan
-           x="470.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Eligible for enrollment</tspan><tspan
+           x="470"
            y="401.5"
            id="tspan358"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan356"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 75</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 75</tspan></text>
     </g>
     <g
-       id="g374">
-      <rect
-         x="628"
-         y="368"
-         width="236"
-         height="44"
-         fill="#fff"
-         stroke="#000"
-         stroke-width="1"
-         id="rect364" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="12"
-         fill="#000"
-         id="text372"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="746.0"
-           y="386.9"
-           id="tspan366"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Eligible for enrollment</tspan><tspan
-           x="746.0"
-           y="401.5"
-           id="tspan370"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan368"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 75</tspan></text>
-    </g>
+       id="g374" />
     <g
        id="g390">
       <rect
@@ -1139,132 +842,79 @@
     </g>
     <g
        id="g416"
-       transform="translate(0,10)">
-      <rect
-         x="776"
-         y="414"
-         width="170"
-         height="36"
-         fill="#d9d9d9"
-         stroke="#000000"
-         stroke-width="1"
-         id="rect408" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="10.5"
-         fill="#000000"
-         id="text414"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
-           x="861"
-           y="435.70001"
-           id="tspan412"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Excluded: (<tspan
-   font-style="italic"
-   id="tspan410"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 0)</tspan></text>
-    </g>
+       transform="translate(0,10)" />
     <g
        id="enrolled_MAM">
       <rect
          x="85"
-         y="472"
+         y="488"
          width="238"
          height="52"
          fill="#9b30d9"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
-         id="rect418" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="12"
-         fill="#fff"
-         id="text428"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="204.0"
-           y="487.6"
-           id="tspan420"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Enrolled in MAM intervention</tspan><tspan
-           x="204.0"
-           y="502.2"
-           id="tspan422"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">cohorts + Baseline (12mo) visit</tspan><tspan
-           x="204.0"
-           y="516.8"
-           id="tspan426"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan424"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 152</tspan></text>
+         id="rect418"
+         style="fill:#d8aef0;fill-opacity:1" />
     </g>
     <g
        id="enrolled_wellnourished">
       <rect
          x="350"
-         y="472"
+         y="488"
          width="238"
          height="52"
          fill="#e8702a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect431" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#000"
+         fill="#000000"
          id="text441"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="469.0"
-           y="487.6"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"
+         y="16"><tspan
+           x="469"
+           y="503.60001"
            id="tspan433"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Enrolled in well-nourished cohort +</tspan><tspan
-           x="469.0"
-           y="502.2"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Enrolled in well-nourished cohort +</tspan><tspan
+           x="469"
+           y="518.20001"
            id="tspan435"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Baseline (12mo) visit</tspan><tspan
-           x="469.0"
-           y="516.8"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Baseline (12mo) visit</tspan><tspan
+           x="469"
+           y="532.79999"
            id="tspan439"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan437"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 70</tspan></text>
-    </g>
-    <g
-       id="enrolled_ref">
-      <rect
-         x="625"
-         y="472"
-         width="238"
-         height="52"
-         fill="#2d6a1e"
-         stroke="#000"
-         stroke-width="1"
-         id="rect444" />
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 70</tspan></text>
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12"
-         fill="#fff"
-         id="text454"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="744.0"
-           y="487.6"
-           id="tspan446"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Enrolled in MAM outcome ref.</tspan><tspan
-           x="744.0"
-           y="502.2"
-           id="tspan448"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">cohort + Baseline (36mo) visit</tspan><tspan
-           x="744.0"
-           y="516.8"
-           id="tspan452"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan450"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 75</tspan></text>
+         fill="#000000"
+         id="text900"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"
+         x="-265.33478"
+         y="16"><tspan
+           sodipodi:role="line"
+           id="tspan2321"
+           x="203.66524"
+           y="503.60001"><tspan
+             x="203.66524"
+             y="503.60001"
+             id="tspan892"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Enrolled in MAM intervention cohorts +</tspan></tspan><tspan
+           sodipodi:role="line"
+           x="203.66524"
+           y="516.93341"
+           id="tspan2327">Baseline (12mo) visit</tspan><tspan
+           sodipodi:role="line"
+           x="203.66524"
+           y="530.26678"
+           id="tspan2331">N = 152</tspan></text>
     </g>
     <g
        id="randomization">
@@ -1274,7 +924,7 @@
          width="142"
          height="36"
          fill="#ff0000"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect457"
          style="fill:#ff8989;fill-opacity:1" />
@@ -1282,14 +932,14 @@
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="13"
-         fill="#000"
+         fill="#000000"
          font-weight="bold"
          id="text461"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="203.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="203"
            y="582.5"
            id="tspan459"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Randomization</tspan></text>
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Continued Intervention</tspan></text>
     </g>
     <g
        id="g476">
@@ -1298,8 +948,8 @@
          y="650"
          width="154"
          height="58"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect464" />
       <text
@@ -1308,24 +958,24 @@
          font-size="11.5"
          fill="#000000"
          id="text474"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial;white-space:pre;inline-size:264.636"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial;white-space:pre;inline-size:264.636;display:inline"
          transform="translate(92.159364,662.39543)"
          xml:space="preserve"><tspan
            x="0"
            y="0"
-           id="tspan3082">Standard Refeeding
+           id="tspan10953">Standard Refeeding
 </tspan><tspan
            x="0"
            y="13.333376"
-           id="tspan3084">(L-RUSF + SQ-LNS)
+           id="tspan10955">(L-RUSF + SQ-LNS)
 </tspan><tspan
            x="0"
            y="26.666751"
-           id="tspan3086">+ PS Stimulation
+           id="tspan10957">+ PS Stimulation
 </tspan><tspan
            x="0"
            y="40.000127"
-           id="tspan3088">N = 77</tspan></text>
+           id="tspan10959">N = 77</tspan></text>
     </g>
     <g
        id="g490">
@@ -1334,8 +984,8 @@
          y="650"
          width="152"
          height="58"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect478" />
     </g>
@@ -1343,9 +993,9 @@
        id="g510">
       <rect
          x="118"
-         y="724"
+         y="738.43329"
          width="145.84515"
-         height="76.0215"
+         height="54.191715"
          fill="#d9d9d9"
          stroke="#000000"
          stroke-width="1"
@@ -1388,9 +1038,9 @@
        id="g534">
       <rect
          x="300"
-         y="724"
+         y="731.65472"
          width="145"
-         height="84"
+         height="67.840057"
          fill="#d9d9d9"
          stroke="#000000"
          stroke-width="1"
@@ -1440,9 +1090,9 @@
        id="g548">
       <rect
          x="490"
-         y="724"
+         y="737.93329"
          width="145"
-         height="64"
+         height="36.883625"
          fill="#d9d9d9"
          stroke="#000000"
          stroke-width="1"
@@ -1478,34 +1128,34 @@
          width="154"
          height="68"
          fill="#f26b7a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect550" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12.5"
-         fill="#000"
+         fill="#000000"
          id="text562"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="94.0"
-           y="839.1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="94"
+           y="839.09998"
            id="tspan552"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">2-year-old follow-up</tspan><tspan
-           x="94.0"
-           y="854.4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">2-year-old follow-up</tspan><tspan
+           x="94"
+           y="854.40002"
            id="tspan554"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">visit</tspan><tspan
-           x="94.0"
-           y="869.6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">visit</tspan><tspan
+           x="94"
+           y="869.59998"
            id="tspan560"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan556"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 70 Bayley; <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 70 Bayley; <tspan
    font-style="italic"
    id="tspan558"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 70 Anthro</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 70 Anthro</tspan></text>
     </g>
     <g
        id="SoC_3yr">
@@ -1515,34 +1165,34 @@
          width="154"
          height="68"
          fill="#f26b7a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect565" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12.5"
-         fill="#000"
+         fill="#000000"
          id="text577"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="94.0"
-           y="951.1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="94"
+           y="951.09998"
            id="tspan567"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">3-year-old follow-up</tspan><tspan
-           x="94.0"
-           y="966.4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">3-year-old follow-up</tspan><tspan
+           x="94"
+           y="966.40002"
            id="tspan569"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">visit</tspan><tspan
-           x="94.0"
-           y="981.6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">visit</tspan><tspan
+           x="94"
+           y="981.59998"
            id="tspan575"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan571"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 68 Bayley; <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 68 Bayley; <tspan
    font-style="italic"
    id="tspan573"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 67 Anthro</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 67 Anthro</tspan></text>
     </g>
     <g
        id="Enh_2yr">
@@ -1552,34 +1202,34 @@
          width="152"
          height="68"
          fill="#33f0d0"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect580" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12.5"
-         fill="#000"
+         fill="#000000"
          id="text592"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="271.0"
-           y="839.1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="271"
+           y="839.09998"
            id="tspan582"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">2-year-old follow-up</tspan><tspan
-           x="271.0"
-           y="854.4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">2-year-old follow-up</tspan><tspan
+           x="271"
+           y="854.40002"
            id="tspan584"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">visit</tspan><tspan
-           x="271.0"
-           y="869.6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">visit</tspan><tspan
+           x="271"
+           y="869.59998"
            id="tspan590"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan586"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 70 Bayley; <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 70 Bayley; <tspan
    font-style="italic"
    id="tspan588"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 70 Anthro</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 70 Anthro</tspan></text>
     </g>
     <g
        id="Enh_3yr">
@@ -1589,34 +1239,34 @@
          width="152"
          height="68"
          fill="#33f0d0"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect595" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12.5"
-         fill="#000"
+         fill="#000000"
          id="text607"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="271.0"
-           y="951.1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="271"
+           y="951.09998"
            id="tspan597"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">3-year-old follow-up</tspan><tspan
-           x="271.0"
-           y="966.4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">3-year-old follow-up</tspan><tspan
+           x="271"
+           y="966.40002"
            id="tspan599"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">visit</tspan><tspan
-           x="271.0"
-           y="981.6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">visit</tspan><tspan
+           x="271"
+           y="981.59998"
            id="tspan605"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan601"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 71 Bayley; <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 71 Bayley; <tspan
    font-style="italic"
    id="tspan603"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 69 Anthro</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 69 Anthro</tspan></text>
     </g>
     <g
        id="WN_2yr">
@@ -1626,34 +1276,34 @@
          width="152"
          height="68"
          fill="#e8702a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect610" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12.5"
-         fill="#000"
+         fill="#000000"
          id="text622"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="465.0"
-           y="839.1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="465"
+           y="839.09998"
            id="tspan612"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">2-year-old follow-up</tspan><tspan
-           x="465.0"
-           y="854.4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">2-year-old follow-up</tspan><tspan
+           x="465"
+           y="854.40002"
            id="tspan614"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">visit</tspan><tspan
-           x="465.0"
-           y="869.6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">visit</tspan><tspan
+           x="465"
+           y="869.59998"
            id="tspan620"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan616"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 65 Bayley; <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 65 Bayley; <tspan
    font-style="italic"
    id="tspan618"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 61 Anthro</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 61 Anthro</tspan></text>
     </g>
     <g
        id="WN_3yr">
@@ -1663,42 +1313,42 @@
          width="152"
          height="68"
          fill="#e8702a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect625" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="12.5"
-         fill="#000"
+         fill="#000000"
          id="text637"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="465.0"
-           y="951.1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="465"
+           y="951.09998"
            id="tspan627"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">3-year-old follow-up</tspan><tspan
-           x="465.0"
-           y="966.4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">3-year-old follow-up</tspan><tspan
+           x="465"
+           y="966.40002"
            id="tspan629"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">visit</tspan><tspan
-           x="465.0"
-           y="981.6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">visit</tspan><tspan
+           x="465"
+           y="981.59998"
            id="tspan635"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan631"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 62 Bayley; <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 62 Bayley; <tspan
    font-style="italic"
    id="tspan633"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 57 Anthro</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 57 Anthro</tspan></text>
     </g>
     <g
        id="g652">
       <rect
-         x="118"
-         y="886.73273"
-         width="146.19753"
-         height="34.290283"
+         x="118.84"
+         y="887.72888"
+         width="145.35751"
+         height="33.294128"
          fill="#d9d9d9"
          stroke="#000000"
          stroke-width="1"
@@ -1799,28 +1449,28 @@
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="9.5"
-         fill="#000"
+         fill="#000000"
          id="text684"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="191.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="191"
            y="1021.5"
            id="tspan678"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Dataset-wide exclusions:</tspan><tspan
-           x="191.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Dataset-wide exclusions:</tspan><tspan
+           x="191"
            y="1033.1"
            id="tspan682"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">&lt; 2 valid Bayleys: <tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">&lt; 2 valid Bayleys: <tspan
    font-style="italic"
    id="tspan680"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 5</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 5</tspan></text>
     </g>
     <g
        id="g702">
       <rect
          x="302.48849"
-         y="1002.4885"
+         y="1005.7289"
          width="149.77109"
-         height="50.53458"
+         height="47.294189"
          fill="#d9d9d9"
          stroke="#000000"
          stroke-width="1"
@@ -1829,27 +1479,27 @@
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="9.5"
-         fill="#000"
+         fill="#000000"
          id="text700"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="377.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="377"
            y="1021.7"
            id="tspan690"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Dataset-wide exclusions:</tspan><tspan
-           x="377.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Dataset-wide exclusions:</tspan><tspan
+           x="377"
            y="1033.3"
            id="tspan694"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">&lt; 2 valid Bayleys: <tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">&lt; 2 valid Bayleys: <tspan
    font-style="italic"
    id="tspan692"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 3</tspan><tspan
-           x="377.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 3</tspan><tspan
+           x="377"
            y="1044.9"
            id="tspan698"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">&lt; 2 valid Anthro: <tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">&lt; 2 valid Anthro: <tspan
    font-style="italic"
    id="tspan696"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 2</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 2</tspan></text>
     </g>
     <g
        id="g718">
@@ -1866,61 +1516,27 @@
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="9.5"
-         fill="#000"
+         fill="#000000"
          id="text716"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="567.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="567"
            y="1021.7"
            id="tspan706"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Dataset-wide exclusions:</tspan><tspan
-           x="567.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Dataset-wide exclusions:</tspan><tspan
+           x="567"
            y="1033.3"
            id="tspan710"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">&lt; 2 valid Bayleys: <tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">&lt; 2 valid Bayleys: <tspan
    font-style="italic"
    id="tspan708"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 5</tspan><tspan
-           x="567.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 5</tspan><tspan
+           x="567"
            y="1044.9"
            id="tspan714"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">&lt; 2 valid Anthro: <tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">&lt; 2 valid Anthro: <tspan
    font-style="italic"
    id="tspan712"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 3</tspan></text>
-    </g>
-    <g
-       id="g732">
-      <rect
-         x="772.24426"
-         y="1018.2289"
-         width="142.76344"
-         height="43.542217"
-         fill="#d9d9d9"
-         stroke="#000000"
-         stroke-width="1"
-         id="rect720" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
-         id="text730"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="844.0"
-           y="1031.7"
-           id="tspan722"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Dataset-wide exclusions:</tspan><tspan
-           x="844.0"
-           y="1043.3"
-           id="tspan724"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Parent withdraw before</tspan><tspan
-           x="844.0"
-           y="1054.9"
-           id="tspan728"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Bayley: <tspan
-   font-style="italic"
-   id="tspan726"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 4</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 3</tspan></text>
     </g>
     <g
        id="included">
@@ -1930,48 +1546,48 @@
          width="168"
          height="82"
          fill="#f26b7a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect734" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="10.5"
-         fill="#000"
+         fill="#000000"
          id="text754"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="101.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="101"
            y="1089.1"
            id="tspan736"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Included in Analyses</tspan><tspan
-           x="101.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Included in Analyses</tspan><tspan
+           x="101"
            y="1101.9"
            id="tspan740"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan738"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 71 Bayley Longitudinal</tspan><tspan
-           x="101.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 71 Bayley Longitudinal</tspan><tspan
+           x="101"
            y="1114.7"
            id="tspan744"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan742"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 68 Bayley Cross-Sectional</tspan><tspan
-           x="101.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 68 Bayley Cross-Sectional</tspan><tspan
+           x="101"
            y="1127.5"
            id="tspan748"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan746"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 77 Anthro Longitudinal</tspan><tspan
-           x="101.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 77 Anthro Longitudinal</tspan><tspan
+           x="101"
            y="1140.3"
            id="tspan752"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan750"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 67 Anthro Cross-Sectional</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 67 Anthro Cross-Sectional</tspan></text>
     </g>
     <text
        text-anchor="middle"
@@ -1979,24 +1595,24 @@
        font-size="11.5"
        fill="#000000"
        id="text961"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial;white-space:pre;inline-size:264.636"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial;white-space:pre;inline-size:264.636;display:inline"
        transform="translate(271.24176,662.91906)"
        xml:space="preserve"><tspan
          x="0"
          y="0"
-         id="tspan3090">Enhanced Refeeding
+         id="tspan10961">Enhanced Refeeding
 </tspan><tspan
          x="0"
          y="13.333376"
-         id="tspan3092">(E-RUSF + ESQ-LNS)
+         id="tspan10963">(E-RUSF + ESQ-LNS)
 </tspan><tspan
          x="0"
          y="26.666751"
-         id="tspan3094">+ PS Stimulation
+         id="tspan10965">+ PS Stimulation
 </tspan><tspan
          x="0"
          y="40.000127"
-         id="tspan3096">N = 75</tspan></text>
+         id="tspan10967">N = 75</tspan></text>
     <g
        id="g779">
       <rect
@@ -2005,48 +1621,48 @@
          width="168"
          height="82"
          fill="#33f0d0"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect757" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="10.5"
-         fill="#000"
+         fill="#000000"
          id="text777"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="279.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="279"
            y="1089.1"
            id="tspan759"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Included in Analyses</tspan><tspan
-           x="279.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Included in Analyses</tspan><tspan
+           x="279"
            y="1101.9"
            id="tspan763"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan761"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 72 Bayley Longitudinal</tspan><tspan
-           x="279.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 72 Bayley Longitudinal</tspan><tspan
+           x="279"
            y="1114.7"
            id="tspan767"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan765"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 71 Bayley Cross-Sectional</tspan><tspan
-           x="279.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 71 Bayley Cross-Sectional</tspan><tspan
+           x="279"
            y="1127.5"
            id="tspan771"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan769"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 73 Anthro Longitudinal</tspan><tspan
-           x="279.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 73 Anthro Longitudinal</tspan><tspan
+           x="279"
            y="1140.3"
            id="tspan775"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan773"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 69 Anthro Cross-Sectional</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 69 Anthro Cross-Sectional</tspan></text>
     </g>
     <g
        id="g803">
@@ -2056,148 +1672,111 @@
          width="168"
          height="82"
          fill="#e8702a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect781" />
       <text
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
          font-size="10.5"
-         fill="#000"
+         fill="#000000"
          id="text801"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="473.0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
+           x="473"
            y="1089.1"
            id="tspan783"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Included in Analyses</tspan><tspan
-           x="473.0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">Included in Analyses</tspan><tspan
+           x="473"
            y="1101.9"
            id="tspan787"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan785"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 65 Bayley Longitudinal</tspan><tspan
-           x="473.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 65 Bayley Longitudinal</tspan><tspan
+           x="473"
            y="1114.7"
            id="tspan791"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan789"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 62 Bayley Cross-Sectional</tspan><tspan
-           x="473.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 62 Bayley Cross-Sectional</tspan><tspan
+           x="473"
            y="1127.5"
            id="tspan795"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan793"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 67 Anthro Longitudinal</tspan><tspan
-           x="473.0"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 67 Anthro Longitudinal</tspan><tspan
+           x="473"
            y="1140.3"
            id="tspan799"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial"><tspan
    font-style="italic"
    id="tspan797"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 57 Anthro Cross-Sectional</tspan></text>
-    </g>
-    <g
-       id="included_ref">
-      <rect
-         x="662"
-         y="1070"
-         width="168"
-         height="50"
-         fill="#2d6a1e"
-         stroke="#000"
-         stroke-width="1"
-         id="rect805" />
-      <text
-         text-anchor="middle"
-         font-family="Arial, Helvetica, sans-serif"
-         font-size="10.5"
-         fill="#fff"
-         id="text817"
-         style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-           x="746.0"
-           y="1085.9"
-           id="tspan807"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">Included in Analyses</tspan><tspan
-           x="746.0"
-           y="1098.7"
-           id="tspan811"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan809"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 71 Bayley Cross-Sectional</tspan><tspan
-           x="746.0"
-           y="1111.5"
-           id="tspan815"
-           style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px"><tspan
-   font-style="italic"
-   id="tspan813"
-   style="-inkscape-font-specification:Arial;font-family:Arial;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px">N</tspan> = 75 Anthro Cross-Sectional</tspan></text>
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:Arial">N</tspan> = 57 Anthro Cross-Sectional</tspan></text>
     </g>
   </g>
   <g
      id="exploratory_extension">
     <path
-       d="M501 1172V1190"
+       d="m 501,1172 v 18"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path429" />
     <g
        id="exploratory_header">
       <rect
-         x="351.0"
+         x="351"
          y="1190"
          width="300"
          height="44"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
-         stroke-dasharray="5 3"
+         stroke-dasharray="5, 3"
          id="rect432" />
       <text
          x="501"
          y="1208.5"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="13"
-         fill="#000"
+         font-size="13px"
+         fill="#000000"
          id="text434">Secondary analyses (exploratory)</text>
       <text
          x="501"
          y="1224.5"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="13"
-         fill="#000"
+         font-size="13px"
+         fill="#000000"
          id="text436">Recovery outcomes</text>
     </g>
     <path
-       d="M501 1234V1252"
+       d="m 501,1234 v 18"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        id="path439" />
     <path
-       d="M255.0 1252H748.0"
+       d="M 255,1252 H 748"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        id="path441" />
     <path
-       d="M255.0 1252V1270"
+       d="m 255,1252 v 18"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path443" />
     <path
-       d="M748.0 1252V1270"
+       d="m 748,1252 v 18"
        fill="none"
-       stroke="#000"
+       stroke="#000000"
        stroke-width="1.2"
        marker-end="url(#ah)"
        id="path445" />
@@ -2208,25 +1787,25 @@
          y="1270"
          width="476"
          height="282"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect447" />
       <text
-         x="255.0"
+         x="255"
          y="1287"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="11.5"
-         fill="#000"
+         font-size="11.5px"
+         fill="#000000"
          id="text449">Datasets by time point</text>
       <text
-         x="255.0"
+         x="255"
          y="1300"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#000"
+         font-size="9px"
+         fill="#000000"
          id="text451">n with data at week 0 and week 52 after the 12-month baseline</text>
       <rect
          x="183"
@@ -2234,7 +1813,7 @@
          width="100"
          height="20"
          fill="#f26b7a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect453" />
       <text
@@ -2251,7 +1830,7 @@
          width="100"
          height="20"
          fill="#33f0d0"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect458" />
       <text
@@ -2268,118 +1847,118 @@
          width="100"
          height="20"
          fill="#e8702a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect462" />
       <text
-         x="433.0"
+         x="433"
          y="1321.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text464">Well-nourished</text>
       <rect
          x="183"
          y="1328"
          width="50"
          height="14"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="0.5"
          id="rect466" />
       <text
-         x="208.0"
+         x="208"
          y="1338"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#333"
+         font-size="8.5px"
+         fill="#333333"
          id="text468">Wk 0</text>
       <rect
          x="233"
          y="1328"
          width="50"
          height="14"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="0.5"
          id="rect470" />
       <text
-         x="258.0"
+         x="258"
          y="1338"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#333"
+         font-size="8.5px"
+         fill="#333333"
          id="text472">Wk 52</text>
       <rect
          x="283"
          y="1328"
          width="50"
          height="14"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="0.5"
          id="rect474" />
       <text
-         x="308.0"
+         x="308"
          y="1338"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#333"
+         font-size="8.5px"
+         fill="#333333"
          id="text476">Wk 0</text>
       <rect
          x="333"
          y="1328"
          width="50"
          height="14"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="0.5"
          id="rect479" />
       <text
-         x="358.0"
+         x="358"
          y="1338"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#333"
+         font-size="8.5px"
+         fill="#333333"
          id="text481">Wk 52</text>
       <rect
          x="383"
          y="1328"
          width="50"
          height="14"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="0.5"
          id="rect483" />
       <text
-         x="408.0"
+         x="408"
          y="1338"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#333"
+         font-size="8.5px"
+         fill="#333333"
          id="text485">Wk 0</text>
       <rect
          x="433"
          y="1328"
          width="50"
          height="14"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="0.5"
          id="rect487" />
       <text
-         x="458.0"
+         x="458"
          y="1338"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="8.5"
-         fill="#333"
+         font-size="8.5px"
+         fill="#333333"
          id="text489">Wk 52</text>
       <rect
          x="27"
@@ -2393,8 +1972,8 @@
          y="1352"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text493">Behaviour</text>
       <text
@@ -2402,61 +1981,61 @@
          y="1367.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text495">Infant sleep</text>
       <text
-         x="208.0"
+         x="208"
          y="1367.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text497">74</text>
       <text
-         x="258.0"
+         x="258"
          y="1367.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text499">70</text>
       <text
-         x="308.0"
+         x="308"
          y="1367.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text501">69</text>
       <text
-         x="358.0"
+         x="358"
          y="1367.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text503">69</text>
       <text
-         x="408.0"
+         x="408"
          y="1367.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text505">65</text>
       <text
-         x="458.0"
+         x="458"
          y="1367.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text507">65</text>
       <path
-         d="M27 1372L483 1372"
+         d="M 27,1372 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path509" />
       <rect
@@ -2471,8 +2050,8 @@
          y="1382"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text513">Anthropometrics</text>
       <text
@@ -2480,61 +2059,61 @@
          y="1397.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text515">Head measurements</text>
       <text
-         x="208.0"
+         x="208"
          y="1397.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text517">78</text>
       <text
-         x="258.0"
+         x="258"
          y="1397.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text519">73</text>
       <text
-         x="308.0"
+         x="308"
          y="1397.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text521">76</text>
       <text
-         x="358.0"
+         x="358"
          y="1397.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text523">70</text>
       <text
-         x="408.0"
+         x="408"
          y="1397.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text525">70</text>
       <text
-         x="458.0"
+         x="458"
          y="1397.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text527">62</text>
       <path
-         d="M27 1402L483 1402"
+         d="M 27,1402 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path529" />
       <text
@@ -2542,61 +2121,61 @@
          y="1413.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text531">Body measurements</text>
       <text
-         x="208.0"
+         x="208"
          y="1413.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text533">79</text>
       <text
-         x="258.0"
+         x="258"
          y="1413.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text535">70</text>
       <text
-         x="308.0"
+         x="308"
          y="1413.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text537">80</text>
       <text
-         x="358.0"
+         x="358"
          y="1413.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text539">71</text>
       <text
-         x="408.0"
+         x="408"
          y="1413.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text541">75</text>
       <text
-         x="458.0"
+         x="458"
          y="1413.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text543">62</text>
       <path
-         d="M27 1418L483 1418"
+         d="M 27,1418 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path545" />
       <rect
@@ -2611,8 +2190,8 @@
          y="1428"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text549">Blood</text>
       <text
@@ -2620,61 +2199,61 @@
          y="1443.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text551">Plasma amino acids</text>
       <text
-         x="208.0"
+         x="208"
          y="1443.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text553">68</text>
       <text
-         x="258.0"
+         x="258"
          y="1443.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text555">68</text>
       <text
-         x="308.0"
+         x="308"
          y="1443.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text557">66</text>
       <text
-         x="358.0"
+         x="358"
          y="1443.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text559">68</text>
       <text
-         x="408.0"
+         x="408"
          y="1443.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text561">74</text>
       <text
-         x="458.0"
+         x="458"
          y="1443.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text563">62</text>
       <path
-         d="M27 1448L483 1448"
+         d="M 27,1448 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path565" />
       <text
@@ -2682,61 +2261,61 @@
          y="1459.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text567">Plasma lipids</text>
       <text
-         x="208.0"
+         x="208"
          y="1459.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text569">74</text>
       <text
-         x="258.0"
+         x="258"
          y="1459.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text571">69</text>
       <text
-         x="308.0"
+         x="308"
          y="1459.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text573">76</text>
       <text
-         x="358.0"
+         x="358"
          y="1459.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text575">65</text>
       <text
-         x="408.0"
+         x="408"
          y="1459.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text578">73</text>
       <text
-         x="458.0"
+         x="458"
          y="1459.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text580">62</text>
       <path
-         d="M27 1464L483 1464"
+         d="M 27,1464 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path582" />
       <text
@@ -2744,61 +2323,61 @@
          y="1475.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text584">Plasma water soluble vitamins</text>
       <text
-         x="208.0"
+         x="208"
          y="1475.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text586">68</text>
       <text
-         x="258.0"
+         x="258"
          y="1475.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text588">70</text>
       <text
-         x="308.0"
+         x="308"
          y="1475.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text590">65</text>
       <text
-         x="358.0"
+         x="358"
          y="1475.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text593">66</text>
       <text
-         x="408.0"
+         x="408"
          y="1475.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text595">71</text>
       <text
-         x="458.0"
+         x="458"
          y="1475.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text597">62</text>
       <path
-         d="M27 1480L483 1480"
+         d="M 27,1480 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path599" />
       <rect
@@ -2813,8 +2392,8 @@
          y="1490"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text603">Fecal microbiome</text>
       <text
@@ -2822,61 +2401,61 @@
          y="1505.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text605">Gut microbiome alpha diversity</text>
       <text
-         x="208.0"
+         x="208"
          y="1505.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text608">78</text>
       <text
-         x="258.0"
+         x="258"
          y="1505.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text610">72</text>
       <text
-         x="308.0"
+         x="308"
          y="1505.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text612">78</text>
       <text
-         x="358.0"
+         x="358"
          y="1505.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text614">71</text>
       <text
-         x="408.0"
+         x="408"
          y="1505.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text616">74</text>
       <text
-         x="458.0"
+         x="458"
          y="1505.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text618">65</text>
       <path
-         d="M27 1510L483 1510"
+         d="M 27,1510 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path620" />
       <text
@@ -2884,61 +2463,61 @@
          y="1521.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text623">Gut microbiome species</text>
       <text
-         x="208.0"
+         x="208"
          y="1521.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text625">78</text>
       <text
-         x="258.0"
+         x="258"
          y="1521.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text627">72</text>
       <text
-         x="308.0"
+         x="308"
          y="1521.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text629">78</text>
       <text
-         x="358.0"
+         x="358"
          y="1521.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text631">71</text>
       <text
-         x="408.0"
+         x="408"
          y="1521.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text633">74</text>
       <text
-         x="458.0"
+         x="458"
          y="1521.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text635">65</text>
       <path
-         d="M27 1526L483 1526"
+         d="M 27,1526 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path637" />
       <text
@@ -2946,61 +2525,61 @@
          y="1537.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text639">Gut microbiome gene pathways</text>
       <text
-         x="208.0"
+         x="208"
          y="1537.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text641">78</text>
       <text
-         x="258.0"
+         x="258"
          y="1537.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text643">72</text>
       <text
-         x="308.0"
+         x="308"
          y="1537.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text645">78</text>
       <text
-         x="358.0"
+         x="358"
          y="1537.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text647">72</text>
       <text
-         x="408.0"
+         x="408"
          y="1537.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text649">74</text>
       <text
-         x="458.0"
+         x="458"
          y="1537.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text651">65</text>
       <path
-         d="M27 1542L483 1542"
+         d="M 27,1542 H 483"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path653" />
       <rect
@@ -3009,43 +2588,43 @@
          width="456"
          height="200"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect655" />
       <path
-         d="M183 1342L183 1542"
+         d="m 183,1342 v 200"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="0.75"
          id="path657" />
       <path
-         d="M283 1342L283 1542"
+         d="m 283,1342 v 200"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="0.75"
          id="path659" />
       <path
-         d="M383 1342L383 1542"
+         d="m 383,1342 v 200"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="0.75"
          id="path661" />
       <path
-         d="M233 1342L233 1542"
+         d="m 233,1342 v 200"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path663" />
       <path
-         d="M333 1342L333 1542"
+         d="m 333,1342 v 200"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path665" />
       <path
-         d="M433 1342L433 1542"
+         d="m 433,1342 v 200"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path667" />
     </g>
@@ -3056,25 +2635,25 @@
          y="1270"
          width="430"
          height="238"
-         fill="#fff"
-         stroke="#000"
+         fill="#ffffff"
+         stroke="#000000"
          stroke-width="1"
          id="rect670" />
       <text
-         x="748.0"
+         x="748"
          y="1287"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="11.5"
-         fill="#000"
+         font-size="11.5px"
+         fill="#000000"
          id="text673">Other datasets</text>
       <text
-         x="748.0"
+         x="748"
          y="1300"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#000"
+         font-size="9px"
+         fill="#000000"
          id="text675">n with data per cohort</text>
       <rect
          x="701"
@@ -3082,7 +2661,7 @@
          width="84"
          height="20"
          fill="#f26b7a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect677" />
       <text
@@ -3100,7 +2679,7 @@
          width="84"
          height="20"
          fill="#33f0d0"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect681" />
       <text
@@ -3118,7 +2697,7 @@
          width="84"
          height="20"
          fill="#e8702a"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect685" />
       <text
@@ -3142,8 +2721,8 @@
          y="1338"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text691">Environment</text>
       <text
@@ -3151,37 +2730,37 @@
          y="1353.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text693">Parent economics</text>
       <text
-         x="743.0"
+         x="743"
          y="1353.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text695">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1353.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text697">80</text>
       <text
-         x="911.0"
+         x="911"
          y="1353.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text699">75</text>
       <path
-         d="M543 1358L953 1358"
+         d="M 543,1358 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path701" />
       <text
@@ -3189,37 +2768,37 @@
          y="1369.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text703">Parent education</text>
       <text
-         x="743.0"
+         x="743"
          y="1369.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text705">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1369.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text707">80</text>
       <text
-         x="911.0"
+         x="911"
          y="1369.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text709">75</text>
       <path
-         d="M543 1374L953 1374"
+         d="M 543,1374 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path711" />
       <text
@@ -3227,37 +2806,37 @@
          y="1385.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text713">Family characteristics</text>
       <text
-         x="743.0"
+         x="743"
          y="1385.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text715">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1385.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text717">80</text>
       <text
-         x="911.0"
+         x="911"
          y="1385.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text719">75</text>
       <path
-         d="M543 1390L953 1390"
+         d="M 543,1390 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path721" />
       <text
@@ -3265,37 +2844,37 @@
          y="1401.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text723">Household characteristics</text>
       <text
-         x="743.0"
+         x="743"
          y="1401.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text725">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1401.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text727">80</text>
       <text
-         x="911.0"
+         x="911"
          y="1401.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text729">75</text>
       <path
-         d="M543 1406L953 1406"
+         d="M 543,1406 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path731" />
       <text
@@ -3303,37 +2882,37 @@
          y="1417.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text733">Family media consumption</text>
       <text
-         x="743.0"
+         x="743"
          y="1417.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text735">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1417.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text737">80</text>
       <text
-         x="911.0"
+         x="911"
          y="1417.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text739">75</text>
       <path
-         d="M543 1422L953 1422"
+         d="M 543,1422 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path741" />
       <text
@@ -3341,37 +2920,37 @@
          y="1433.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text743">Household sanitation practices</text>
       <text
-         x="743.0"
+         x="743"
          y="1433.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text745">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1433.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text747">80</text>
       <text
-         x="911.0"
+         x="911"
          y="1433.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text749">75</text>
       <path
-         d="M543 1438L953 1438"
+         d="M 543,1438 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path751" />
       <rect
@@ -3386,8 +2965,8 @@
          y="1448"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text755">Genetics</text>
       <text
@@ -3395,37 +2974,37 @@
          y="1463.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text757">Polygenic risk scores (PRS)</text>
       <text
-         x="743.0"
+         x="743"
          y="1463.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text759">79</text>
       <text
-         x="827.0"
+         x="827"
          y="1463.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text761">78</text>
       <text
-         x="911.0"
+         x="911"
          y="1463.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text763">73</text>
       <path
-         d="M543 1468L953 1468"
+         d="M 543,1468 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path765" />
       <rect
@@ -3440,8 +3019,8 @@
          y="1478"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9"
-         fill="#222"
+         font-size="9px"
+         fill="#222222"
          font-style="italic"
          id="text769">Surveillance</text>
       <text
@@ -3449,37 +3028,37 @@
          y="1493.3"
          text-anchor="start"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text771">Surveillance of child during visits</text>
       <text
-         x="743.0"
+         x="743"
          y="1493.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text773">77</text>
       <text
-         x="827.0"
+         x="827"
          y="1493.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#000"
+         font-size="9.5px"
+         fill="#000000"
          id="text775">74</text>
       <text
-         x="911.0"
+         x="911"
          y="1493.3"
          text-anchor="middle"
          font-family="Arial, Helvetica, sans-serif"
-         font-size="9.5"
-         fill="#555"
+         font-size="9.5px"
+         fill="#555555"
          id="text778">N/D</text>
       <path
-         d="M543 1498L953 1498"
+         d="M 543,1498 H 953"
          fill="none"
-         stroke="#bbb"
+         stroke="#bbbbbb"
          stroke-width="0.5"
          id="path780" />
       <rect
@@ -3488,36 +3067,36 @@
          width="410"
          height="170"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="1"
          id="rect782" />
       <path
-         d="M701 1328L701 1498"
+         d="m 701,1328 v 170"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="0.75"
          id="path784" />
       <path
-         d="M785 1328L785 1498"
+         d="m 785,1328 v 170"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="0.75"
          id="path786" />
       <path
-         d="M869 1328L869 1498"
+         d="m 869,1328 v 170"
          fill="none"
-         stroke="#000"
+         stroke="#000000"
          stroke-width="0.75"
          id="path788" />
     </g>
     <g
        id="g1113"
-       transform="translate(0,-60)">
+       transform="translate(120,-60)">
       <rect
-         x="11.26983"
-         y="777.89459"
-         width="931.6413"
-         height="451.10123"
+         x="7.8213949"
+         y="536.40594"
+         width="797.43829"
+         height="692.5899"
          fill="#ffffff"
          stroke="#000000"
          stroke-width="1"
@@ -3544,18 +3123,18 @@
   </metadata>
   <text
      xml:space="preserve"
-     style="font-size:11.7859px;fill:none;fill-opacity:0.929412;stroke:#000000;stroke-width:0.736619;stroke-linecap:round;stroke-linejoin:bevel;paint-order:stroke markers fill"
-     x="801.94415"
-     y="737.02386"
+     style="font-size:13.1583px;fill:none;fill-opacity:0.929412;stroke:#000000;stroke-width:0.822392;stroke-linecap:round;stroke-linejoin:bevel;paint-order:stroke markers fill"
+     x="776.05908"
+     y="496.91898"
      id="text1907"><tspan
        sodipodi:role="line"
        id="tspan1905"
-       x="801.94415"
-       y="737.02386"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Arial;-inkscape-font-specification:Arial;fill:#000000;stroke:none;stroke-width:0.736619">Primary analysis</tspan><tspan
+       x="776.05908"
+       y="496.91898"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Arial;-inkscape-font-specification:Arial;fill:#000000;stroke:none;stroke-width:0.822392">Primary analysis</tspan><tspan
        sodipodi:role="line"
-       x="801.94415"
-       y="751.86371"
+       x="776.05908"
+       y="513.48688"
        id="tspan1909"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Arial;-inkscape-font-specification:Arial;fill:#000000;stroke:none;stroke-width:0.736619">(Neurological outcomes)</tspan></text>
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Arial;-inkscape-font-specification:Arial;fill:#000000;stroke:none;stroke-width:0.822392">(Neurological outcomes)</tspan></text>
 </svg>

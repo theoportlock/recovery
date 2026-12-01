@@ -30,8 +30,8 @@ bash -c '. env.sh &amp;&amp; {}'</data>
   --hue Recovery \
   --id subjectID \
   --output $WORK/healthy_change/allis_multiline.svg</data>
-  <data key="d4">3556.420042844655</data>
-  <data key="d5">-105.127008716161</data>
+  <data key="d4">3354.538850970607</data>
+  <data key="d5">-205.10626564426119</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; multiline.py \
@@ -103,8 +103,8 @@ bash -c '. env.sh &amp;&amp; merge.py $WORK/healthy_change/maaslin/*.tsv \
   -s qval_individual \
   -g name filename model \
   -o $WORK/healthy_change/healthychange_summary.tsv</data>
-  <data key="d4">3519.7250097926326</data>
-  <data key="d5">-313.6203573890315</data>
+  <data key="d4">3352.45202223985</data>
+  <data key="d5">-396.2955121564989</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; maaslin_sig_summary.py \
@@ -211,8 +211,8 @@ mkdir -p $WORK/healthy_change/{maaslin,change,overall}'</data>
   $WORK/healthy_change/overall/*.tsv \
   -a \
   -o $WORK/healthy_change/rec_merged.tsv</data>
-  <data key="d4">1341.5788118089215</data>
-  <data key="d5">728.3100845805149</data>
+  <data key="d4">1253.2357287572793</data>
+  <data key="d5">734.935815809388</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; merge.py \
@@ -227,8 +227,8 @@ bash -c '. env.sh &amp;&amp; merge.py \
 </node>
 <node id="05b34ebc-bb72-4db1-835f-78a960acfc33">
   <data key="d3">hbar_fig3.py</data>
-  <data key="d4">1870.6505878205053</data>
-  <data key="d5">756.4745202673892</data>
+  <data key="d4">1626.1072215154693</data>
+  <data key="d5">760.1747787201882</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; hbar_fig3.py'</data>
@@ -281,8 +281,8 @@ Rows: 343396 (includes duplicates and self-distances)
   --distance-col distance \
   -o $WORK/healthy_change/pcoa/{}.tsv \
 :::: $CONF/timedatasets.txt</data>
-  <data key="d4">1185.0261170000801</data>
-  <data key="d5">976.2202754364417</data>
+  <data key="d4">1115.455939096912</data>
+  <data key="d5">982.8460066653148</data>
   <data key="d6">fail</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; parallel -j1 pcoa.py \
@@ -320,8 +320,8 @@ ValueError: Distance matrix contains 8018748 missing values. Edge list does not 
   --group-col timepoint \
   -o $WORK/healthy_change/spindle/{}.svg \
 :::: $CONF/timedatasets.txt</data>
-  <data key="d4">1599.152993189342</data>
-  <data key="d5">965.50179622112</data>
+  <data key="d4">1529.5828152861739</data>
+  <data key="d5">972.1275274499931</data>
   <data key="d6">fail</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; parallel -j1 spindle.py \
@@ -374,8 +374,8 @@ FileNotFoundError: [Errno 2] No such file or directory: '/home/tpor598/recovery/
   $WORK/healthy_change/spindle/*.svg \
   --rows 3 \
   -o $WORK/healthy_change/all_spindle.svg</data>
-  <data key="d4">2018.996875981794</data>
-  <data key="d5">985.1732051616075</data>
+  <data key="d4">1949.4266980786258</data>
+  <data key="d5">991.7989363904805</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; arrange_svgs.py \
@@ -1486,8 +1486,8 @@ bash -c '. env.sh &amp;&amp; grep -v '\''^lipids$'\'' $CONF/timedatasets.txt | p
   $WORK/healthy_change/allhealthychange.tsv \
   -q 'pval_individual &lt; 0.1' \
   -o $WORK/healthy_change/healthychange.tsv</data>
-  <data key="d4">3099.1396685359773</data>
-  <data key="d5">21.127422505238656</data>
+  <data key="d4">3351.0104888740766</data>
+  <data key="d5">-7.712747762482508</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; filter.py \

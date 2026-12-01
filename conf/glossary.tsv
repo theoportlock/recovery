@@ -1,15 +1,47 @@
 Abbreviation	Description
-WLZ_WHZ (z-score)	weight-for-height/length z-score
-MUAC (cm)	mid-upper arm circumference
-HC	head circumferance
-feature	The feature being tested.
-metadata	"The metadata variable included in the model (e.g., Recovery, Sex, Age)."
-value	"The specific level or value of the metadata variable used in the comparison (e.g., ""Recovered"" vs reference)."
-name	The model term name corresponding to the metadata variable (often matches the design matrix encoding).
+A_improvement(%)	"Percentage change in the PERMANOVA test statistic (pseudo-F, Bray–Curtis) between arm A (Local RUSF) and well-nourished controls from baseline (t1) to the second timepoint (t2, timepoint 52): 100 × (F_t1 / F_t2 ? 1). Positive values mean convergence toward the well-nourished state, negative values mean divergence."
+A_t1_pval	PERMANOVA p-value (Bray–Curtis) for arm A vs well-nourished controls at baseline (timepoint 0).
+A_t2_pval	PERMANOVA p-value for arm A vs well-nourished controls at t2 (timepoint 52). Values > 0.05 get the hashtag in Fig. 4b (no significant difference from well-nourished).
+B_improvement(%)	"As A_improvement(%), but for arm B (ERUSF) vs well-nourished controls."
+B_t1_pval	PERMANOVA p-value for arm B (ERUSF) vs well-nourished controls at baseline.
+B_t2_pval	PERMANOVA p-value for arm B (ERUSF) vs well-nourished controls at t2. Values > 0.05 get the hashtag in Fig. 4b.
 coef	"Estimated model coefficient. In abundance models, represents log2 fold-change per unit increase in the metadata variable; in prevalence models, represents change in log-odds of presence."
+dataset	"Name of the input feature table (data layer) analysed, e.g. sleep, aa, species, pathways."
+error	Any error raised while fitting the model for that association; NA if the fit succeeded.
+evaluate_only_abundance	"Run setting indicating that only abundance (linear) models were fit and prevalence (logistic) models were skipped (MaAsLin3 evaluate_only = ""abundance"")."
+feature	The feature being tested.
+filename	Name or path of the input or results file the row was generated from.
+formula	"The lme4-style model formula fitted for each feature (fixed effects, plus any random effects)."
+HC	Head circumference
+max_significance	"FDR-corrected q-value threshold (default 0.1) used to call an association significant, and to decide which results go into significant_results.tsv and the plots."
+median_comparison_abundance	"Whether abundance coefficients were tested against the median coefficient for that metadata variable across all features, rather than against 0 (default TRUE). This is recommended for relative-abundance data because it accounts for compositionality."
+metadata	"The metadata variable included in the model (e.g., Recovery, Sex, Age)."
+min_abundance	Abundance cut-off for feature filtering. A feature is kept if its abundance exceeds this value in more than min_prevalence of samples. It is applied after normalization and before transformation (default 0).
+min_prevalence	Minimum fraction of samples in which a feature must exceed min_abundance to be kept for analysis (default 0).
+model	Which model produced the row: abundance (linear) or prevalence (logistic).
+MUAC (cm)	Mid-upper arm circumference
+N	Total number of data points (samples) for the feature in that association.
+N_not_zero	Number of those data points where the feature is non-zero.
+n_sig	Number of associations that were significant (q-value ? max_significance) in the run.
+n_sig_down	Number of significant associations with a negative coefficient (lower abundance/prevalence with the metadata variable).
+n_sig_up	Number of significant associations with a positive coefficient (higher abundance/prevalence with the metadata variable).
+n_tested	Total number of feature–metadata associations tested in the run.
+name	The model term name corresponding to the metadata variable (often matches the design matrix encoding).
+normalization	"Normalization applied to features before transformation and modelling: TSS (total sum scaling; default and recommended), CLR, or NONE."
 null_hypothesis	"The reference value against which the coefficient is tested (typically 0, or the median for certain models)."
-stderr	"Standard error of the coefficient estimate, reflecting uncertainty in the effect size."
+pct_sig	Percentage of tested associations that were significant (n_sig / n_tested × 100).
+pct_sig_down	Percentage of tested associations that were significant with a negative coefficient.
+pct_sig_up	Percentage of tested associations that were significant with a positive coefficient.
 pval_individual	Raw p-value for the individual association between the feature and metadata variable.
-qval_individual	"False Discovery Rate (FDR)-adjusted p-value (q-value) for the individual association, correcting across all tests."
 pval_joint	"Combined p-value integrating both abundance and prevalence signals, derived using a Beta(1,2) model on the minimum p-value."
+qval_individual	"False Discovery Rate (FDR)-adjusted p-value (q-value) for the individual association, corrected across all abundance and prevalence tests that fit without errors."
 qval_joint	"FDR-corrected version of the joint p-value, used to assess overall association significance."
+random_effect	Variable(s) included as random intercepts (e.g. subject ID) to account for repeated measures.
+reference	"Reference level for a categorical variable with more than two levels (given as variable,reference). Other levels are tested against it."
+small_random_effects	"Whether random effects were automatically swapped for fixed effects in the logistic prevalence model, to cope with too few observations per group."
+stderr	"Standard error of the coefficient estimate, reflecting uncertainty in the effect size."
+transform	"Transformation applied after normalization: LOG (base 2; default and recommended), PLOG (pseudo-log), or NONE."
+value	"The specific level or value of the metadata variable used in the comparison (e.g., ""Recovered"" vs reference)."
+warn_prevalence	Whether MaAsLin3 flags prevalence associations that are probably induced by abundance associations (default TRUE). This needs the linear models to be refit on TSS log-transformed data.
+WLZ_WHZ (z-score)	Weight-for-height/length z-score
+

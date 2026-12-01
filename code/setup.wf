@@ -99,8 +99,8 @@ bash -c '. env.sh &amp;&amp; format_surveillance.py'</data>
   $WORK/cleaned/bfpob.tsv \
   -j outer \
   -o $WORK/cleaned/meta.tsv</data>
-  <data key="d4">-462.0885651752301</data>
-  <data key="d5">469.6865249311124</data>
+  <data key="d4">-517.3029920825064</data>
+  <data key="d5">476.31225615998557</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; merge.py \
@@ -264,8 +264,8 @@ bash -c '. env.sh &amp;&amp; format_bfpob.py'</data>
   --keep-parent \
   -l "t__" \
   -o $WORK/cleaned/species.tsv</data>
-  <data key="d4">-543.9883057665897</data>
-  <data key="d5">-56.43670513692622</data>
+  <data key="d4">-528.5282662325524</data>
+  <data key="d5">-56.436705136926236</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; extract_taxa.py \
@@ -326,8 +326,8 @@ bash -c '. env.sh &amp;&amp; mkdir -p $WORK/cleaned'</data>
   <data key="d3">scale.py log \
   $WORK/cleaned/unlogged_lipids.tsv \
   -o $WORK/cleaned/lipids.tsv</data>
-  <data key="d4">-581.0198645651299</data>
-  <data key="d5">-437.10498240991126</data>
+  <data key="d4">-521.3882835052714</data>
+  <data key="d5">-432.68782825732916</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; scale.py log \
@@ -803,8 +803,8 @@ bash -c '. env.sh &amp;&amp; wget -q https://data.humdata.org/dataset/a6fedebe-7
     --dtype "bool" \
     -o $WORK/cleaned/{}.tsv \
   ::: education household media_consumption family sanitation</data>
-  <data key="d4">-538.3844877254132</data>
-  <data key="d5">265.9576309871127</data>
+  <data key="d4">-525.1330252676669</data>
+  <data key="d5">250.4975914530753</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; parallel -j1 \
@@ -857,8 +857,8 @@ bash -c '. env.sh &amp;&amp; wget -q -O $WORK/mpa.nwk \
   $WORK/cleaned/metaphlan.tsv \
   -t $WORK/mpa.nwk \
   -o $WORK/cleaned/alpha_diversity.tsv</data>
-  <data key="d4">-593.3314575008544</data>
-  <data key="d5">81.55205160919468</data>
+  <data key="d4">-522.6569910595407</data>
+  <data key="d5">88.17778283806783</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; alpha_diversity.py \
@@ -1830,8 +1830,8 @@ bash -c '. env.sh &amp;&amp; select_features.py \
 </node>
 <node id="d9d8e84b-2529-49e0-a3b1-344e8628146a">
   <data key="d3">calculate_age.py \
-  -i "data/06. LEAP_Child_anthropometry_for_1_Yrs_MAM (Baseline to ATP 3.04) on 26-May-2024.xlsx" \
-     "data/07. LEAP_Child_Anthropometry_for_1_Yrs_Normal (Baseline to ATP 3.04) on 01-Jan-2024 2.xlsx" \
+  -i "$DATA/06. LEAP_Child_anthropometry_for_1_Yrs_MAM (Baseline to ATP 3.04) on 26-May-2024.xlsx" \
+     "$DATA/07. LEAP_Child_Anthropometry_for_1_Yrs_Normal (Baseline to ATP 3.04) on 01-Jan-2024 2.xlsx" \
   -o $WORK/cleaned/anthro_age.tsv</data>
   <data key="d4">-1443.8106783098165</data>
   <data key="d5">-544.1321254952281</data>
