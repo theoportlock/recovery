@@ -7,7 +7,7 @@ rm -rf $WORK/table3
 mkdir -p $WORK/table3/work/{selected,formatted,descriptive}
 
 select_features.py \
-	$WORK/filtered/recovery_status_1sd.tsv \
+	$WORK/filtered/recovery_status_2sd.tsv \
 	-c Recovered \
 	-o $WORK/table3/work/recovery.tsv
 
@@ -48,7 +48,7 @@ filter.py \
 	
 select_features.py \
 	$WORK/table3/work/MAM_recovery_stats/merged_stats_Recoverstats.tsv \
-	-c 'target,p_value' \
+	-c 'target,statistic,p_value' \
 	--drop-index \
 	-o $WORK/table3/work/MAM_recovery_stats/merged_stats_Recoverstats_vals.tsv
 
