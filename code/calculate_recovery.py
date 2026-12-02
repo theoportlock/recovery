@@ -77,7 +77,7 @@ def main():
     yr2_recovered = filt.groupby("subjectID")["Recovered"].any().astype(bool)
 
     # --- Focus on MAM participants ---
-    meta = meta.loc[meta["Condition"] == "MAM"].copy()
+    #meta = meta.loc[meta["Condition"] == "MAM"].copy()
 
     # --- Define Recovery_status categories ---
     meta["Recovery_status"] = "No recovery"

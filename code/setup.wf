@@ -1407,14 +1407,14 @@ bash -c '. env.sh &amp;&amp; calculate_recovery.py \
   -t -1 \
   -o $WORK/filtered/recovery_status_1sd.tsv'</data>
   <data key="d8">Recovery_status
-No recovery             94
-Unsustained recovery    45
-Sustained recovery      17
-Delayed recovery         3
+No recovery             107
+Unsustained recovery     63
+Sustained recovery       61
+Delayed recovery          3
 Name: count, dtype: int64
 </data>
   <data key="d9"></data>
-  <data key="d10">11862</data>
+  <data key="d10">53286</data>
   <data key="d11">0</data>
 </node>
 <node id="ede9a0cc-c58b-4784-93e4-54a3a68f0825">

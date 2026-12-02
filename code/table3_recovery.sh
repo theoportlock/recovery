@@ -41,11 +41,6 @@ descriptive_stats.sh \
 	$WORK/table3/work/MAM_data_merged_recovery.tsv \
 	$WORK/table3/work/MAM_recovery_stats
 	
-#filter.py \
-#	$WORK/table3/work/MAM_recovery_stats/merged_stats.tsv \
-#	-q 'source == "Recovered.Recovered"' \
-#	--drop \
-#	-o $WORK/table3/work/MAM_recovery_stats/merged_stats_Recoverstats.tsv
 filter.py \
 	$WORK/table3/work/MAM_recovery_stats/merged_stats.tsv \
 	-q 'source == "Recovered.Recovered"' \
@@ -62,3 +57,9 @@ merge.py \
 	$WORK/table3/work/merged.tsv \
 	$WORK/table3/work/MAM_recovery_stats/merged_stats_Recoverstats_vals.tsv \
 	-o $WORK/table3/work/merged_stats.tsv
+
+fdr.py \
+  $WORK/table3/work/merged_stats.tsv \
+  -p p_value \
+  --colname qval \
+  -o $WORK/table3/work/merged_stats_fdr.tsv
