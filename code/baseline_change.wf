@@ -113,7 +113,7 @@ bash -c '. env.sh &amp;&amp; polar.py \
   <data key="d8">✔ Polar plot saved to /home/tpor598/recovery/newresults/baseline_change/genetics_recovery.svg
 </data>
   <data key="d9"></data>
-  <data key="d10">32599</data>
+  <data key="d10">25733</data>
   <data key="d11">0</data>
 </node>
 <node id="6d46e087-86b7-44f4-8268-e04ad35f3275">
@@ -192,8 +192,8 @@ mkdir -p $WORK/baseline_change/maaslin/{baseline,change}'</data>
   -x Recovery \
   -y 'aspartic_acid' \
   -o $WORK/baseline_change/maaslin/aspartic.svg</data>
-  <data key="d4">1989.1302264403134</data>
-  <data key="d5">122.13521910616859</data>
+  <data key="d4">1813.7284361911475</data>
+  <data key="d5">118.4032661221438</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; box.py \
@@ -436,23 +436,23 @@ bash -c '. env.sh &amp;&amp; maaslin3.R \
 	--transform NONE \
 	--warn_prevalence False \
 	--evaluate_only abundance \
-	--max_pngs 0 \
+	--max_pngs 5 \
 	$WORK/filtered/genetics.tsv \
 	$WORK/filtered/meta_MAM.tsv \
 	$WORK/baseline_change/maaslin/baseline/genetics | tail'</data>
-  <data key="d8">2026-11-15 20:34:13.90 WARNING::Deleting existing fitted file: /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/fits/fitted_linear.rds
-2026-11-15 20:34:13.90 INFO::Writing fitted values to file /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/fits/fitted_linear.rds
-2026-11-15 20:34:13.93 INFO::Writing all the results to file (ordered 
+  <data key="d8">2026-12-03 09:00:14.93 WARNING::Deleting existing fitted file: /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/fits/fitted_linear.rds
+2026-12-03 09:00:14.93 INFO::Writing fitted values to file /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/fits/fitted_linear.rds
+2026-12-03 09:00:14.94 INFO::Writing all the results to file (ordered 
             by increasing individual q-values): /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/all_results.tsv
-2026-11-15 20:34:13.93 INFO::Writing the significant results without errors (those which have joint q-values less than or equal to the threshold of 0.100000 ) to file (ordered by increasing individual q-values): /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/significant_results.tsv
-2026-11-15 20:34:13.98 INFO::Writing summary plot of significant
+2026-12-03 09:00:14.94 INFO::Writing the significant results without errors (those which have joint q-values less than or equal to the threshold of 0.100000 ) to file (ordered by increasing individual q-values): /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/significant_results.tsv
+2026-12-03 09:00:14.95 INFO::Writing summary plot of significant
                         results to file: /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/figures/summary_plot.pdf
-2026-11-15 20:34:22.51 INFO::Writing association plots (one for each significant association) to output folder: /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/figures
-2026-11-15 20:34:22.60 INFO::All associations had errors 
+2026-12-03 09:00:18.69 INFO::Writing association plots (one for each significant association) to output folder: /home/tpor598/recovery/newresults/baseline_change/maaslin/baseline/genetics/figures
+2026-12-03 09:00:18.72 INFO::All associations had errors 
                                 or were insignificant.
 </data>
   <data key="d9"></data>
-  <data key="d10">57318</data>
+  <data key="d10">14304</data>
   <data key="d11">0</data>
 </node>
 <node id="ed1a047c-4ee4-44c2-856b-b8c1afa35d7c">
@@ -763,8 +763,8 @@ bash -c '. env.sh &amp;&amp; maaslin3.R \
   -s qval_individual \
   -g name filename model \
   -o $WORK/baseline_change/maaslin/baselinechange_summary.tsv</data>
-  <data key="d4">1988.1915049680808</data>
-  <data key="d5">-60.88607006210907</data>
+  <data key="d4">1812.7897147189149</data>
+  <data key="d5">-64.61802304613386</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; maaslin_sig_summary.py \
@@ -852,8 +852,8 @@ Summary written to: /home/tpor598/recovery/newresults/baseline_change/maaslin/ba
   $WORK/baseline_change/maaslin/allbaselinechange.tsv \
   -q 'pval_individual &lt; 0.1' \
   -o $WORK/baseline_change/maaslin/baselinechange.tsv</data>
-  <data key="d4">1488.9865726619591</data>
-  <data key="d5">156.47514946959663</data>
+  <data key="d4">1811.8005057801051</data>
+  <data key="d5">-192.46245453672282</data>
   <data key="d6">ran</data>
   <data key="d7">cd ~/recovery
 bash -c '. env.sh &amp;&amp; filter.py \
